@@ -1,1 +1,1 @@
-TODO: Write a guide for creating themes using token and scope information.
+Use editor tokens and scope inspector built-in VS Code to see the syntax information.
